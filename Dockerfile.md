@@ -72,7 +72,7 @@ ENV var1=Kathmandu var2=Nepal
 - Specify directory or mount point within a container and store data into that location
 - If container is stopped or deleted, data persists
 ```
-docker run -it -v /test-vol --name=volumn1 CONTAINER_NAME /bin/bash
+docker run -it -v /test-vol --name=volume1 CONTAINER_NAME /bin/bash
 VOLUME /data
 ```
 - To remove: `docker rm -v CONTAINER_NAME`
